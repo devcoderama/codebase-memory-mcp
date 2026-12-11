@@ -23,7 +23,7 @@ This note is automated, but it is not a brush-off: it exists so you know what ha
 - **Keep it rebased** on `main` — the tree moves quickly, and a conflicting branch cannot be reviewed as the diff you intended.
 - Every commit needs a sign-off (`git commit -s`) — CI enforces DCO.
 
-Changes to MCP tools, pipeline passes, the build system or dependencies need a short design discussion on the issue first — see [What Requires Explicit Maintainer Approval](https://github.com/DeusData/codebase-memory-mcp/blob/main/CONTRIBUTING.md#what-requires-explicit-maintainer-approval).
+Changes to MCP tools, pipeline passes, the build system or dependencies need a short design discussion on the issue first — see [What Requires Explicit Maintainer Approval](https://github.com/devcoderama/codebase-memory-mcp/blob/main/CONTRIBUTING.md#what-requires-explicit-maintainer-approval).
 
 **It will not be closed for inactivity.** No stale bot touches pull requests here.
 

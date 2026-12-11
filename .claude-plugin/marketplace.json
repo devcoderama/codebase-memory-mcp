@@ -2,8 +2,8 @@
   "name": "codebase-memory",
   "description": "The codebase-memory-mcp code knowledge graph server, as a Claude Code plugin.",
   "owner": {
-    "name": "DeusData",
-    "url": "https://github.com/DeusData"
+    "name": "devcoderama",
+    "url": "https://github.com/devcoderama"
   },
   "plugins": [
     {

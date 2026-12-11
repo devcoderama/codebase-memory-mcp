@@ -272,7 +272,7 @@ test('a loopback download fetches from a local server and refuses its redirects'
 
 test('CBM_DOWNLOAD_URL follows install.sh: HTTPS or exact-loopback HTTP only', () => {
   const { version } = require('../package.json');
-  const githubBase = `https://github.com/DeusData/codebase-memory-mcp/releases/download/v${version}`;
+  const githubBase = `https://github.com/devcoderama/codebase-memory-mcp/releases/download/v${version}`;
   assert.deepEqual(resolveDownloadBase({}), { base: githubBase, loopback: false });
   assert.deepEqual(
     resolveDownloadBase({ CBM_DOWNLOAD_URL: '' }), { base: githubBase, loopback: false },

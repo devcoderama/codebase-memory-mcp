@@ -87,7 +87,7 @@ reports `run_all`. Static reachability alone never omits a suite.
    ```bash
    CBM_VERSION=vX.Y.Z   # a release that contains the features you use (see below)
    asset=codebase-memory-mcp-linux-amd64.tar.gz
-   gh release download "$CBM_VERSION" --repo DeusData/codebase-memory-mcp \
+   gh release download "$CBM_VERSION" --repo devcoderama/codebase-memory-mcp \
      --pattern "$asset" --pattern checksums.txt --dir "$RUNNER_TEMP/cbm"
    (cd "$RUNNER_TEMP/cbm" && grep " $asset\$" checksums.txt | sha256sum -c - &&
      tar -xzf "$asset" codebase-memory-mcp)

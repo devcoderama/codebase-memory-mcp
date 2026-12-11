@@ -6,10 +6,10 @@
 //
 // Install:
 //
-//	go install github.com/DeusData/codebase-memory-mcp/pkg/go/cmd/codebase-memory-mcp@latest
+//	go install github.com/devcoderama/codebase-memory-mcp/pkg/go/cmd/codebase-memory-mcp@latest
 //
 // For testing, CBM_DOWNLOAD_URL overrides the download base URL (default
-// https://github.com/DeusData/codebase-memory-mcp/releases/download/v<version>):
+// https://github.com/devcoderama/codebase-memory-mcp/releases/download/v<version>):
 // the archive and checksums.txt are fetched from <CBM_DOWNLOAD_URL>/<file>. It
 // must be https://, or plain http:// to exactly localhost, 127.0.0.1, or [::1]
 // (optional port; no proxy, no redirects).
@@ -43,7 +43,7 @@ import (
 )
 
 const (
-	repo              = "DeusData/codebase-memory-mcp"
+	repo              = "devcoderama/codebase-memory-mcp"
 	version           = "0.13.0"
 	windowsBinaryName = "codebase-memory-mcp.exe"
 
@@ -112,7 +112,7 @@ func main() {
 	if mutation == "update" {
 		fmt.Fprintln(
 			os.Stderr,
-			"This Go wrapper is maintained by Go. Update it with \"go install github.com/DeusData/codebase-memory-mcp/pkg/go/cmd/codebase-memory-mcp@latest\".",
+			"This Go wrapper is maintained by Go. Update it with \"go install github.com/devcoderama/codebase-memory-mcp/pkg/go/cmd/codebase-memory-mcp@latest\".",
 		)
 		os.Exit(2)
 	}

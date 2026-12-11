@@ -1,18 +1,18 @@
 # codebase-memory-mcp: local code intelligence for AI agents via MCP
 
-[![GitHub Release](https://img.shields.io/github/v/release/DeusData/codebase-memory-mcp?style=flat&color=blue)](https://github.com/DeusData/codebase-memory-mcp/releases/latest)
+[![GitHub Release](https://img.shields.io/github/v/release/devcoderama/codebase-memory-mcp?style=flat&color=blue)](https://github.com/devcoderama/codebase-memory-mcp/releases/latest)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![CI](https://img.shields.io/github/actions/workflow/status/DeusData/codebase-memory-mcp/release.yml?branch=main&label=main%20CI)](https://github.com/DeusData/codebase-memory-mcp/actions/workflows/release.yml)
+[![CI](https://img.shields.io/github/actions/workflow/status/devcoderama/codebase-memory-mcp/release.yml?branch=main&label=main%20CI)](https://github.com/devcoderama/codebase-memory-mcp/actions/workflows/release.yml)
 [![Native and frontend tests](https://img.shields.io/badge/tests-native_%2B_frontend-blue)](#tests)
 [![MCP tools](https://img.shields.io/badge/MCP_tools-17-blue)](#mcp-tools)
-[![Languages](https://img.shields.io/badge/languages-165-orange)](https://github.com/DeusData/codebase-memory-mcp)
+[![Languages](https://img.shields.io/badge/languages-165-orange)](https://github.com/devcoderama/codebase-memory-mcp)
 [![Hybrid LSP](https://img.shields.io/badge/Hybrid_LSP-type_resolution-blue)](#hybrid-lsp)
-[![Agents](https://img.shields.io/badge/agent_surfaces-46-purple)](https://github.com/DeusData/codebase-memory-mcp)
-[![Pure C](https://img.shields.io/badge/pure_C-no_language_runtime-blue)](https://github.com/DeusData/codebase-memory-mcp)
-[![Platform](https://img.shields.io/badge/macOS_%7C_Linux_%7C_Windows-supported-lightgrey)](https://github.com/DeusData/codebase-memory-mcp/releases/latest)
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/DeusData/codebase-memory-mcp/badge)](https://scorecard.dev/viewer/?uri=github.com/DeusData/codebase-memory-mcp)
+[![Agents](https://img.shields.io/badge/agent_surfaces-46-purple)](https://github.com/devcoderama/codebase-memory-mcp)
+[![Pure C](https://img.shields.io/badge/pure_C-no_language_runtime-blue)](https://github.com/devcoderama/codebase-memory-mcp)
+[![Platform](https://img.shields.io/badge/macOS_%7C_Linux_%7C_Windows-supported-lightgrey)](https://github.com/devcoderama/codebase-memory-mcp/releases/latest)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/devcoderama/codebase-memory-mcp/badge)](https://scorecard.dev/viewer/?uri=github.com/devcoderama/codebase-memory-mcp)
 [![SLSA 3](https://slsa.dev/images/gh-badge-level3.svg)](https://slsa.dev)
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-scanned_every_release-brightgreen?logo=virustotal)](https://github.com/DeusData/codebase-memory-mcp/releases/latest)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-scanned_every_release-brightgreen?logo=virustotal)](https://github.com/devcoderama/codebase-memory-mcp/releases/latest)
 [![arXiv](https://img.shields.io/badge/arXiv-2603.27277-b31b1b?logo=arxiv)](https://arxiv.org/abs/2603.27277)
 [![Join the community on Discord](https://img.shields.io/badge/Discord-Join_the_community-5865F2?logo=discord&logoColor=white)](https://discord.gg/KguGXxg2X)
 
@@ -70,7 +70,7 @@ The high-resolution GIFs show CBM Lens Beta on 20 October 2026; the still images
 
 **Install the latest release** (macOS / Linux):
 ```bash
-curl -fsSL https://raw.githubusercontent.com/DeusData/codebase-memory-mcp/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/devcoderama/codebase-memory-mcp/main/install.sh | bash
 ```
 
 The standard native release includes CBM Lens. Start it after installation with `codebase-memory-mcp daemon start --open --port=9749`. The [Nix packages](#nix-flake) and [source builds](#build-from-source) also offer builds without the UI.
@@ -78,7 +78,7 @@ The standard native release includes CBM Lens. Start it after installation with 
 **Windows** (PowerShell):
 ```powershell
 # 1. Download the installer
-Invoke-WebRequest -Uri https://raw.githubusercontent.com/DeusData/codebase-memory-mcp/main/install.ps1 -OutFile install.ps1
+Invoke-WebRequest -Uri https://raw.githubusercontent.com/devcoderama/codebase-memory-mcp/main/install.ps1 -OutFile install.ps1
 
 # 2. (Optional but recommended) Inspect the script
 notepad install.ps1
@@ -108,7 +108,7 @@ Restart your coding agent. Say **"Index this project"**: done.
 <details>
 <summary>Manual install</summary>
 
-1. **Download** the archive for your platform from the [latest release](https://github.com/DeusData/codebase-memory-mcp/releases/latest):
+1. **Download** the archive for your platform from the [latest release](https://github.com/devcoderama/codebase-memory-mcp/releases/latest):
    - `codebase-memory-mcp-<os>-<arch>.tar.gz` (macOS/Linux) or `.zip` (Windows)
 
 2. **Extract and install** (each archive includes `install.sh` or `install.ps1`):
@@ -297,8 +297,8 @@ Release candidates (`vX.Y.Z-rc.N`) are cut automatically twice a week when `main
 npm install -g codebase-memory-mcp@next      # npm: the `next` dist-tag
 pip install -U --pre codebase-memory-mcp     # PyPI: pre-releases
 # install script: point it at one release candidate's assets
-curl -fsSL https://raw.githubusercontent.com/DeusData/codebase-memory-mcp/main/install.sh \
-  | CBM_DOWNLOAD_URL=https://github.com/DeusData/codebase-memory-mcp/releases/download/vX.Y.Z-rc.N bash
+curl -fsSL https://raw.githubusercontent.com/devcoderama/codebase-memory-mcp/main/install.sh \
+  | CBM_DOWNLOAD_URL=https://github.com/devcoderama/codebase-memory-mcp/releases/download/vX.Y.Z-rc.N bash
 ```
 
 Two things to know when testing one:
@@ -543,13 +543,13 @@ Every release includes `checksums.txt` with SHA-256 hashes. The executable is se
 **macOS / Linux:**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/DeusData/codebase-memory-mcp/main/scripts/setup.sh | bash
+curl -fsSL https://raw.githubusercontent.com/devcoderama/codebase-memory-mcp/main/scripts/setup.sh | bash
 ```
 
 **Windows (PowerShell):**
 
 ```powershell
-irm https://raw.githubusercontent.com/DeusData/codebase-memory-mcp/main/scripts/setup-windows.ps1 | iex
+irm https://raw.githubusercontent.com/devcoderama/codebase-memory-mcp/main/scripts/setup-windows.ps1 | iex
 ```
 
 </details>
@@ -580,18 +580,18 @@ Run directly without installing:
 
 ```bash
 # Standard server
-nix run github:DeusData/codebase-memory-mcp
+nix run github:devcoderama/codebase-memory-mcp
 
 # Server with CBM Lens embedded
-nix run github:DeusData/codebase-memory-mcp#codebase-memory-mcp-ui -- --ui=true --port=9749
+nix run github:devcoderama/codebase-memory-mcp#codebase-memory-mcp-ui -- --ui=true --port=9749
 # then open http://127.0.0.1:9749
 ```
 
 Or build a binary into `./result/bin/codebase-memory-mcp`:
 
 ```bash
-nix build github:DeusData/codebase-memory-mcp                          # standard
-nix build github:DeusData/codebase-memory-mcp#codebase-memory-mcp-ui   # with UI
+nix build github:devcoderama/codebase-memory-mcp                          # standard
+nix build github:devcoderama/codebase-memory-mcp#codebase-memory-mcp-ui   # with UI
 ```
 
 Working in a clone? Use `.` in place of the flake URL, e.g. `nix run .#codebase-memory-mcp-ui -- --ui=true`, or drop into a shell that puts the binary on `PATH` with `nix shell .#codebase-memory-mcp-ui`.
@@ -601,7 +601,7 @@ Working in a clone? Use `.` in place of the flake URL, e.g. `nix run .#codebase-
 ### Install via Claude Code
 
 ```
-You: "Install this MCP server: https://github.com/DeusData/codebase-memory-mcp"
+You: "Install this MCP server: https://github.com/devcoderama/codebase-memory-mcp"
 ```
 
 ### Install via Claude Code plugin
@@ -610,7 +610,7 @@ This repository is also a Claude Code plugin marketplace, so you can find and
 add the server from inside Claude Code:
 
 ```bash
-claude plugin marketplace add DeusData/codebase-memory-mcp
+claude plugin marketplace add devcoderama/codebase-memory-mcp
 claude plugin install codebase-memory@codebase-memory
 ```
 
@@ -646,7 +646,7 @@ running an installer.
 > **Contributor checks need a few extra tools.** `scripts/test.sh` requires `zip`, `python3`, and `curl`. `scripts/lint.sh` requires `cppcheck`, `clang-format`, and `clang-tidy`; `scripts/lint.sh --ci`, which is what CI runs, skips `clang-tidy`.
 
 ```bash
-git clone https://github.com/DeusData/codebase-memory-mcp.git
+git clone https://github.com/devcoderama/codebase-memory-mcp.git
 cd codebase-memory-mcp
 scripts/build.sh --with-ui          # the shipped composition (CBM Lens embedded, needs Node.js)
 scripts/build.sh                    # without the UI (development only)
@@ -792,6 +792,14 @@ overwrite user-modified agents.
 | Oh My Pi (omp) | Detected | Effective agent directory (`OMP_PROFILE` / `PI_CODING_AGENT_DIR`; default `~/.omp/agent/mcp.json`) | Skill and three direct-MCP graph-tool subagents (Scout/Verify/Auditor); preserves user `AGENTS.md` |
 | agentty | Detected | `~/.agentty/mcp.json` (overridden by `$AGENTTY_MCP_CONFIG`) | Skill in `~/.agentty/skills` (Claude-compatible SKILL.md) |
 | Sourcegraph Cody | Explicit opt-in | Existing `$CBM_CODY_CONFIG_PATH` | MCP only |
+| Muse | Manual (opt-in) | none — one-shot CLI calls, no MCP config file | Shared `~/.agents/skills/codebase-memory/SKILL.md` + `docs/MUSE.md`; see the note below |
+
+Muse is **not** auto-configured by the installer: it has no local MCP client
+config file, so there is nothing to detect or write. It uses the same binary
+through one-shot CLI calls (`codebase-memory-mcp cli --json <tool>`, documented
+in the shared skill's “Calling via CLI” section and in [`docs/MUSE.md`](docs/MUSE.md)).
+The 46 surfaces above are the installer-configured ones; Muse is documented,
+not auto-installed.
 
 For Codex, install keeps only a tiny managed activation pointer in global
 `$CODEX_HOME/AGENTS.md`; all detailed behavior lives in the installed `codebase-memory` skill.
@@ -1220,7 +1228,7 @@ internal/cbm/         Vendored tree-sitter grammars (165 languages) + AST extrac
 Every release is verified through a multi-layer pipeline before publication:
 
 - **VirusTotal**: all 24 executable candidates (unstripped, debug-stripped and stripped) across the eight release products are scanned before smoke/soak (clean is preferred and only the single-Microsoft `!ml` tolerance documented in [SECURITY.md](SECURITY.md#our-release-policy) may pass; the number of engines that returned a decisive result is recorded as evidence but is VirusTotal fleet availability, not a pass condition). The selected executable is packaged without changing its SHA-256, release notes link the verdict for the exact bytes shipped, and the full per-candidate evidence is published alongside the release as TSVs for anyone auditing the selection. Every distinct object extracted from the shipped containers; `install.sh`, `install.ps1`, `LICENSE`, `THIRD_PARTY_NOTICES.md`, the MCPB `manifest.json` and the unpacked UI assets; is then scanned as well, so the full published surface is covered, not just the executables.
-- **SLSA Level 3**: cryptographic build provenance generated by the trusted GitHub Actions build workflow; verify with `gh attestation verify <file> --repo DeusData/codebase-memory-mcp --signer-workflow DeusData/codebase-memory-mcp/.github/workflows/_build.yml`
+- **SLSA Level 3**: cryptographic build provenance generated by the trusted GitHub Actions build workflow; verify with `gh attestation verify <file> --repo devcoderama/codebase-memory-mcp --signer-workflow devcoderama/codebase-memory-mcp/.github/workflows/_build.yml`
 - **Sigstore cosign**: keyless signatures on all artifacts; bundles included in every release
 - **SHA-256 checksums**: `checksums.txt` published with every release; verified by both install scripts before extraction
 - **CodeQL SAST**: blocks release pipeline if any open alerts remain
@@ -1241,7 +1249,7 @@ The [v0.11.0 release notes](https://github.com/DeusData/codebase-memory-mcp/rele
 | `windows-amd64` | `7edcd3807ebcfd85ec19...` | [clean](https://www.virustotal.com/gui/file/7edcd3807ebcfd85ec1968985964080f2589748da2fc3c7ce9261eebab31ff04/detection) |
 | `windows-arm64` | `5615aa31e3cdbe6155e7...` | [clean](https://www.virustotal.com/gui/file/5615aa31e3cdbe6155e7096c43d07e62e335fe34d28e489b4cc3ce113e81b4e6/detection) |
 
-The release also publishes [candidate scan results](https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.11.0/virustotal-candidate-results.tsv), [binary provenance](https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.11.0/release-candidates.tsv), and [selection records](https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.11.0/release-selection.tsv). For subsequent versions, use the scan evidence linked from the [latest release](https://github.com/DeusData/codebase-memory-mcp/releases/latest).
+The release also publishes [candidate scan results](https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.11.0/virustotal-candidate-results.tsv), [binary provenance](https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.11.0/release-candidates.tsv), and [selection records](https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.11.0/release-selection.tsv). For subsequent versions, use the scan evidence linked from the [latest release](https://github.com/devcoderama/codebase-memory-mcp/releases/latest).
 
 ## Help shape what comes next
 

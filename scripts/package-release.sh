@@ -294,8 +294,8 @@ build_mcpb_bundle() {
   "display_name": "Codebase Memory",
   "version": "$mcpb_version",
   "description": "Local code intelligence connecting code, docs and infrastructure for developers and AI agents.",
-  "author": { "name": "DeusData", "url": "https://github.com/DeusData" },
-  "repository": { "type": "git", "url": "https://github.com/DeusData/codebase-memory-mcp" },
+  "author": { "name": "devcoderama", "url": "https://github.com/devcoderama" },
+  "repository": { "type": "git", "url": "https://github.com/devcoderama/codebase-memory-mcp" },
   "homepage": "https://deusdata.github.io/codebase-memory-mcp/",
   "license": "MIT",
   "server": {

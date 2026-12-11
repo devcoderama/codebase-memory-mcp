@@ -1978,6 +1978,18 @@ static const char skill_content[] =
     "\"<name from list_projects>\", name_pattern: \".*OrderHandler.*\" })`. "
     "List the server's tools before assuming one is missing.\n"
     "\n"
+    "## Calling via CLI (no MCP client)\n"
+    "\n"
+    "Agents without an MCP client — Muse, Pi, or any shell — call the same tools "
+    "one-shot through the binary: `codebase-memory-mcp cli --json <tool>` reads one "
+    "JSON object of arguments on stdin and prints one JSON object on stdout (the last "
+    "parseable line; earlier lines are daemon logs). Start the daemon first with "
+    "`codebase-memory-mcp daemon start`, then index with `index_repository`, e.g. "
+    "`echo '{\"path\": \"/abs/repo\", \"project_name\": \"my-repo\"}' | codebase-memory-mcp "
+    "cli --json index_repository`. Tool names and arguments are identical to the MCP "
+    "tools listed below; `list_projects` and `index_status` take no arguments "
+    "(`echo '{}' | codebase-memory-mcp cli --json list_projects`).\n"
+    "\n"
     "## Quick Decision Matrix\n"
     "\n"
     "| Question | Tool call |\n"
@@ -8995,7 +9007,7 @@ static int verify_download_checksum(const char *archive_path, const char *archiv
     } else {
         checksum_url_length =
             snprintf(checksum_url, sizeof(checksum_url), "%s",
-                     "https://github.com/DeusData/codebase-memory-mcp/releases/latest/"
+                     "https://github.com/devcoderama/codebase-memory-mcp/releases/latest/"
                      "download/checksums.txt");
     }
     if (checksum_url_length <= 0 || (size_t)checksum_url_length >= sizeof(checksum_url)) {
@@ -14888,7 +14900,7 @@ static void build_update_url(char *url, int url_sz, const char *os, const char *
     const char *base_url =
         cbm_safe_getenv("CBM_DOWNLOAD_URL", base_url_buf, sizeof(base_url_buf), NULL);
     if (!base_url || !base_url[0]) {
-        base_url = "https://github.com/DeusData/codebase-memory-mcp/releases/latest/download";
+        base_url = "https://github.com/devcoderama/codebase-memory-mcp/releases/latest/download";
     }
     /* Linux ships a fully-static "-portable" build; the standard linux binary
      * dynamically links glibc 2.38+ and fails on older distros. macOS/Windows
@@ -15000,7 +15012,7 @@ static bool prefix_icase(const char *s, const char *prefix) {
  * Returns heap-allocated tag (e.g. "v0.5.7") or NULL on failure. */
 static char *fetch_latest_tag(void) {
     FILE *fp = cbm_popen(
-        "curl -sfI https://github.com/DeusData/codebase-memory-mcp/releases/latest 2>/dev/null",
+        "curl -sfI https://github.com/devcoderama/codebase-memory-mcp/releases/latest 2>/dev/null",
         "r");
     if (!fp) {
         return NULL;

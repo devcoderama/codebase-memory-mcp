@@ -52,7 +52,7 @@
           "operatingSystem": "macOS, Linux, Windows",
           "description": "A local MCP server for AI coding agents. Connect code, docs and infrastructure in a persistent knowledge graph, with 17 tools and native CLI access.",
           "url": "https://deusdata.github.io/codebase-memory-mcp/",
-          "downloadUrl": "https://github.com/DeusData/codebase-memory-mcp/releases/latest",
+          "downloadUrl": "https://github.com/devcoderama/codebase-memory-mcp/releases/latest",
           "license": "https://opensource.org/licenses/MIT",
           "isAccessibleForFree": true,
           "offers": {
@@ -92,7 +92,7 @@
           "@type": "SoftwareSourceCode",
           "@id": "https://deusdata.github.io/codebase-memory-mcp/#source",
           "name": "codebase-memory-mcp",
-          "codeRepository": "https://github.com/DeusData/codebase-memory-mcp",
+          "codeRepository": "https://github.com/devcoderama/codebase-memory-mcp",
           "programmingLanguage": "C",
           "license": "https://opensource.org/licenses/MIT",
           "targetProduct": {
@@ -330,7 +330,7 @@
         <div class="nav-actions">
             <div class="community-badges" role="group" aria-label="Community links">
                 <a class="community-link" href="https://discord.gg/KguGXxg2X" title="Join the community on Discord"><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2.5h10v8H7l-3.5 3v-3H3z"/><path d="M5.5 5.5h5M5.5 8h3"/></svg>Discord</a>
-                <a class="community-link" href="https://github.com/DeusData/codebase-memory-mcp" title="Star Codebase Memory on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m8 1.5 2 4.1 4.5.7-3.3 3.2.8 4.5L8 11.9 4 14l.8-4.5L1.5 6.3l4.5-.7z"/></svg>Star on GitHub</a>
+                <a class="community-link" href="https://github.com/devcoderama/codebase-memory-mcp" title="Star Codebase Memory on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m8 1.5 2 4.1 4.5.7-3.3 3.2.8 4.5L8 11.9 4 14l.8-4.5L1.5 6.3l4.5-.7z"/></svg>Star on GitHub</a>
             </div>
             <a class="nav-install" href="#install">Get started</a>
         </div>
@@ -358,7 +358,7 @@
         <figure class="product-shot">
             <div class="shot-bar"><span class="live">CBM LENS · OPEN BETA v0.0.1</span><span class="shot-path">codebase-memory-mcp / architecture</span><span>LOCAL WORKSPACE</span></div>
             <a href="images/lens-overview.gif" aria-label="View the full CBM Lens architecture walkthrough"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/lens-architecture.png" width="1440" height="900"><img src="images/lens-overview.gif" width="1600" height="1000" alt="CBM Lens architecture walkthrough: open src/foundation, select arena.c and read its source beside the map" fetchpriority="high"></picture></a>
-            <figcaption>See the MCP server’s graph through CBM Lens, its optional visual companion. Open beta v0.0.1, captured in October 2026. <a href="https://github.com/DeusData/codebase-memory-mcp/blob/main/docs/images/README.md">Capture details ↗</a></figcaption>
+            <figcaption>See the MCP server’s graph through CBM Lens, its optional visual companion. Open beta v0.0.1, captured in October 2026. <a href="https://github.com/devcoderama/codebase-memory-mcp/blob/main/docs/images/README.md">Capture details ↗</a></figcaption>
         </figure>
         <div class="facts" aria-label="Project at a glance">
             <div><strong>One connected graph</strong><span>Source, docs and infrastructure</span></div>
@@ -384,13 +384,13 @@
                 <span class="number">02 / DOCUMENTATION</span><h3>Why does it work this way?</h3>
                 <p>Bring documentation into the graph. Search sections, follow resolved code references, and keep architecture decisions close to their implementation.</p>
                 <ul><li>Markdown, reStructuredText and AsciiDoc sections</li><li>Searchable pages from PDFs with text layers</li><li>ADRs, supersession and supported doc comments</li></ul>
-                <a class="source-link" href="https://github.com/DeusData/codebase-memory-mcp#documentation-connected-to-code">Documentation support →</a>
+                <a class="source-link" href="https://github.com/devcoderama/codebase-memory-mcp#documentation-connected-to-code">Documentation support →</a>
             </article>
             <article class="connection" id="infrastructure">
                 <span class="number">03 / INFRASTRUCTURE</span><h3>What builds and deploys it?</h3>
                 <p>Connect supported infrastructure and configuration to source. Trace the path from a service to the program inside its container.</p>
                 <ul><li>Docker, Compose, Kubernetes, Helm and Kustomize</li><li>Terraform / OpenTofu, Terragrunt and Ansible</li><li>Shell, Make and supported CI steps</li></ul>
-                <a class="source-link" href="https://github.com/DeusData/codebase-memory-mcp#infrastructure-and-deployment">Infrastructure support →</a>
+                <a class="source-link" href="https://github.com/devcoderama/codebase-memory-mcp#infrastructure-and-deployment">Infrastructure support →</a>
             </article>
         </div>
         <div class="trace-strip" aria-label="Example of a resolvable deployment path">
@@ -405,16 +405,16 @@
             <p>Give your coding agent structural context through 17 MCP tools. Query the same graph from the CLI and open source evidence whenever a result needs verification.</p>
         </div>
         <article class="feature-row" id="semantic-search"><h3>Find the right starting point</h3><div><p>Search by symbol, structure, text or meaning. Combine regex and graph filters, BM25 full-text search, and local semantic search to find relevant code even when the wording differs.</p><div class="tags"><span class="tag">search_graph</span><span class="tag">search_code</span><span class="tag">get_file_outline</span></div></div></article>
-        <article class="feature-row" id="hybrid-lsp"><h3>Follow actual relationships</h3><div><p>Tree-sitter parsing and Hybrid LSP resolution build call and dependency relationships for supported languages. Trace callers, callees, data flow and supported cross-service links; query more complex patterns with Cypher.</p><p>Language and framework coverage varies. <a href="https://github.com/DeusData/codebase-memory-mcp#language-support">Check the support matrix →</a></p></div></article>
+        <article class="feature-row" id="hybrid-lsp"><h3>Follow actual relationships</h3><div><p>Tree-sitter parsing and Hybrid LSP resolution build call and dependency relationships for supported languages. Trace callers, callees, data flow and supported cross-service links; query more complex patterns with Cypher.</p><p>Language and framework coverage varies. <a href="https://github.com/devcoderama/codebase-memory-mcp#language-support">Check the support matrix →</a></p></div></article>
         <article class="feature-row"><h3>Understand change</h3><div><p>Map a diff to affected symbols, investigate the blast radius, compare graph snapshots and inspect related tests. Near-clone and semantic relationships help surface related implementations worth reviewing.</p><div class="tags"><span class="tag">detect_changes</span><span class="tag">compare_graphs</span><span class="tag">SIMILAR_TO</span></div></div></article>
         <article class="feature-row"><h3>Connect the wider system</h3><div><p>Link multiple repositories in the same store. Explore service relationships across HTTP, gRPC, GraphQL, tRPC and supported async patterns, or ingest runtime traces to add observed relationships.</p><div class="tags"><span class="tag">Cross-repo intelligence</span><span class="tag">ingest_traces</span><span class="tag">get_architecture</span></div></div></article>
         <article class="feature-row"><h3>Know what the index knows</h3><div><p>Inspect index status and recorded coverage before making a claim. Coverage diagnostics identify skipped, partial or stale evidence so you can read the relevant source directly. Preserve architecture decisions with ADR management.</p><div class="tags"><span class="tag">check_index_coverage</span><span class="tag">index_status</span><span class="tag">manage_adr</span></div></div></article>
-        <details><summary>Explore all 17 MCP tools</summary><div class="tool-list"><code>index_repository</code><code>search_graph</code><code>query_graph</code><code>trace_path</code><code>get_code_snippet</code><code>get_file_outline</code><code>get_graph_schema</code><code>compare_graphs</code><code>get_architecture</code><code>search_code</code><code>list_projects</code><code>delete_project</code><code>index_status</code><code>check_index_coverage</code><code>detect_changes</code><code>manage_adr</code><code>ingest_traces</code></div><p><a href="https://github.com/DeusData/codebase-memory-mcp#mcp-tools">Tool reference, inputs and examples →</a></p></details>
+        <details><summary>Explore all 17 MCP tools</summary><div class="tool-list"><code>index_repository</code><code>search_graph</code><code>query_graph</code><code>trace_path</code><code>get_code_snippet</code><code>get_file_outline</code><code>get_graph_schema</code><code>compare_graphs</code><code>get_architecture</code><code>search_code</code><code>list_projects</code><code>delete_project</code><code>index_status</code><code>check_index_coverage</code><code>detect_changes</code><code>manage_adr</code><code>ingest_traces</code></div><p><a href="https://github.com/devcoderama/codebase-memory-mcp#mcp-tools">Tool reference, inputs and examples →</a></p></details>
     </section>
 
     <section class="section" id="smart-ci">
         <div class="split">
-            <div><p class="eyebrow">Smart CI <span class="label">Experimental</span></p><h2>Turn change impact<br>into test selection.</h2><p>Combine static reachability, changed tests and admitted per-test coverage to explain which tests a change reaches. Use the result to focus supported CI runs.</p><p>Job selection uses repository-specific path rules. Test narrowing currently supports C/C++ with supported <code>TEST</code>/<code>SUITE</code>-style harnesses or declared equivalents.</p><p class="fine">Start in shadow mode and validate your harness before enabling gating. This repository narrows its Linux x86_64 PR unit-test leg; release and dry-run workflows retain full execution.</p><a class="source-link" href="https://github.com/DeusData/codebase-memory-mcp/blob/main/docs/SMART_CI.md">Read the Smart CI setup guide →</a></div>
+            <div><p class="eyebrow">Smart CI <span class="label">Experimental</span></p><h2>Turn change impact<br>into test selection.</h2><p>Combine static reachability, changed tests and admitted per-test coverage to explain which tests a change reaches. Use the result to focus supported CI runs.</p><p>Job selection uses repository-specific path rules. Test narrowing currently supports C/C++ with supported <code>TEST</code>/<code>SUITE</code>-style harnesses or declared equivalents.</p><p class="fine">Start in shadow mode and validate your harness before enabling gating. This repository narrows its Linux x86_64 PR unit-test leg; release and dry-run workflows retain full execution.</p><a class="source-link" href="https://github.com/devcoderama/codebase-memory-mcp/blob/main/docs/SMART_CI.md">Read the Smart CI setup guide →</a></div>
             <div class="ci-panel">
                 <div class="ci-title">FROM CHANGE TO EXPLAINED SELECTION</div>
                 <div class="ci-step"><span class="number">01</span><div><strong>Establish a baseline</strong><p>Publish the graph and compatible per-test coverage with <code>test-impact publish</code>.</p></div></div>
@@ -436,7 +436,7 @@
             <p><strong>Detected automatically (40):</strong> Claude Code, Codex CLI, Gemini CLI, Zed, OpenCode, Antigravity, Aider, KiloCode, VS Code, Cursor, Windsurf, Augment / Auggie, OpenClaw, Kiro, Junie, Hermes, OpenHands, Cline, Warp, Qwen Code, GitHub Copilot CLI, Factory Droid, Crush, Goose, Mistral Vibe, Grok Build, Qoder CLI, Kimi Code CLI, GitLab Duo CLI, Rovo Dev CLI, Amp, Devin CLI / Local, Tabnine, Amazon Q Developer IDE, CodeBuddy Code CLI, IBM Bob Shell, Pochi, Pi, Oh My Pi (omp), and agentty.</p>
             <p><strong>Conditional or explicit (6):</strong> Continue / cn, Visual Studio, TRAE, Roo Code, IBM Bob IDE, and Sourcegraph Cody.</p>
             <p>These are client surfaces, not a promise of identical MCP, hook or subagent support. For example, Pi receives instructions and a skill; Warp's detected skill installation is counted while its MCP connection remains manual. Other manual, UI, cloud and repository-managed integrations are documented separately.</p>
-            <p><a href="https://github.com/DeusData/codebase-memory-mcp#agent-setup-skills-profiles-and-hooks">Review the client matrix and setup details →</a></p>
+            <p><a href="https://github.com/devcoderama/codebase-memory-mcp#agent-setup-skills-profiles-and-hooks">Review the client matrix and setup details →</a></p>
         </details>
     </section>
 
@@ -458,26 +458,26 @@
             <figure><a href="images/lens-chat.gif" aria-label="View the full Lens local chat walkthrough"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/lens-chat.png" width="1440" height="1200"><img src="images/lens-chat.gif" width="1600" height="1000" alt="CBM Lens local chat walkthrough: callers and callees of arena_grow answered directly from the indexed graph" loading="lazy"></picture></a><figcaption><strong>Ask about selected code</strong>Caller and callee answers from the indexed graph.</figcaption></figure>
         </div>
         <p class="fine">Lens is served on loopback. Browser AI downloads its optional model after you enable it. Its explanations should be checked against the displayed source.</p>
-        <a class="source-link" href="https://github.com/DeusData/codebase-memory-mcp#cbm-lens-beta-code-visualization-and-source-navigation">Read the Lens guide and watch the walkthroughs →</a>
+        <a class="source-link" href="https://github.com/devcoderama/codebase-memory-mcp#cbm-lens-beta-code-visualization-and-source-navigation">Read the Lens guide and watch the walkthroughs →</a>
     </section>
 
     <section class="section" id="install">
         <div class="section-head"><div><p class="eyebrow">Get started</p><h2>Install. Index. Explore.</h2></div><p>Install the MCP server and configure your coding agent. The native runtime needs no Docker or language runtime; indexing and graph queries need no API key. Standard releases also include the optional Lens open beta.</p></div>
         <div class="split">
             <div><div class="terminal"><div class="terminal-head">TERMINAL · macOS / Linux</div><pre><code><span class="comment"># Install the native release and agent integrations</span>
-<span class="command">curl -fsSL https://raw.githubusercontent.com/DeusData/codebase-memory-mcp/main/install.sh | bash</span>
+<span class="command">curl -fsSL https://raw.githubusercontent.com/devcoderama/codebase-memory-mcp/main/install.sh | bash</span>
 
 <span class="comment"># Restart your agent, then ask:</span>
 "Index this project"
 
 <span class="comment"># Optional: open CBM Lens (open beta)</span>
-<span class="command">codebase-memory-mcp daemon start --open</span></code></pre></div><div class="install-links"><a href="https://github.com/DeusData/codebase-memory-mcp/blob/main/install.sh">Inspect the installer ↗</a><a href="https://github.com/DeusData/codebase-memory-mcp#quick-start">Windows / PowerShell ↗</a><a href="https://github.com/DeusData/codebase-memory-mcp#installation">Other installation methods ↗</a></div></div>
-            <div class="install-copy"><h3>Your machine. Your index.</h3><p>Source analysis and graph storage run locally. Native releases contain the executable and authenticated release-owned assets, including the Lens frontend and agent integration templates.</p><p>Use native packages or the npm, PyPI and Go wrappers. Package wrappers use their respective runtimes. Nix and source builds also offer builds without the UI.</p><p>Choose the clients you want to configure, restart them after installation, then build your first index.</p><a class="button" href="https://github.com/DeusData/codebase-memory-mcp/releases/latest">Download the latest release <span aria-hidden="true">↗</span></a></div>
+<span class="command">codebase-memory-mcp daemon start --open</span></code></pre></div><div class="install-links"><a href="https://github.com/devcoderama/codebase-memory-mcp/blob/main/install.sh">Inspect the installer ↗</a><a href="https://github.com/devcoderama/codebase-memory-mcp#quick-start">Windows / PowerShell ↗</a><a href="https://github.com/devcoderama/codebase-memory-mcp#installation">Other installation methods ↗</a></div></div>
+            <div class="install-copy"><h3>Your machine. Your index.</h3><p>Source analysis and graph storage run locally. Native releases contain the executable and authenticated release-owned assets, including the Lens frontend and agent integration templates.</p><p>Use native packages or the npm, PyPI and Go wrappers. Package wrappers use their respective runtimes. Nix and source builds also offer builds without the UI.</p><p>Choose the clients you want to configure, restart them after installation, then build your first index.</p><a class="button" href="https://github.com/devcoderama/codebase-memory-mcp/releases/latest">Download the latest release <span aria-hidden="true">↗</span></a></div>
         </div>
     </section>
 
     <section class="section" id="performance">
-        <div class="evidence" id="benchmark"><div><p class="eyebrow">Performance and research</p><h2>More useful context.<br>Less repeated work.</h2></div><div><p id="token-savings">Reuse the graph to find relevant symbols, follow relationships and retrieve focused source snippets. Compact, paged results help keep repeated repository exploration out of your agent’s context window.</p><p>Our <a href="https://arxiv.org/abs/2603.27277v1">March 2026 preprint</a> reports <strong>10× lower token use</strong> and <strong>2.1× fewer tool calls</strong> across 31 repositories compared with file-by-file exploration.</p><p>These measurements cover the study’s backend workloads from March 2026. See the paper for the evaluation setup and full results.</p><div class="evidence-links"><a href="https://github.com/DeusData/codebase-memory-mcp#performance">Token-use results ↗</a><a href="https://github.com/DeusData/codebase-memory-mcp/blob/main/docs/BENCHMARK.md">Indexing benchmarks ↗</a><a href="https://arxiv.org/abs/2603.27277">Research paper ↗</a></div></div></div>
+        <div class="evidence" id="benchmark"><div><p class="eyebrow">Performance and research</p><h2>More useful context.<br>Less repeated work.</h2></div><div><p id="token-savings">Reuse the graph to find relevant symbols, follow relationships and retrieve focused source snippets. Compact, paged results help keep repeated repository exploration out of your agent’s context window.</p><p>Our <a href="https://arxiv.org/abs/2603.27277v1">March 2026 preprint</a> reports <strong>10× lower token use</strong> and <strong>2.1× fewer tool calls</strong> across 31 repositories compared with file-by-file exploration.</p><p>These measurements cover the study’s backend workloads from March 2026. See the paper for the evaluation setup and full results.</p><div class="evidence-links"><a href="https://github.com/devcoderama/codebase-memory-mcp#performance">Token-use results ↗</a><a href="https://github.com/devcoderama/codebase-memory-mcp/blob/main/docs/BENCHMARK.md">Indexing benchmarks ↗</a><a href="https://arxiv.org/abs/2603.27277">Research paper ↗</a></div></div></div>
     </section>
 
     <section class="section" id="faq">
@@ -486,25 +486,25 @@
             <details><summary>How does Codebase Memory reduce AI token use?</summary><p>Your agent can query indexed relationships and retrieve the relevant symbols or source snippets instead of repeatedly exploring whole files. Compact results and pagination control how much context each query returns. The benefit depends on the task; <a href="#token-savings">explore the published token-use measurements</a>.</p></details>
             <details><summary>Does Codebase Memory send my source code anywhere?</summary><p>The backend indexes source and stores and queries its graph locally. Your coding agent has its own data-handling settings. Lens can optionally download a browser model after you enable it, with inference on-device. Installers and update checks use the network to obtain releases and assets.</p></details>
             <details><summary>How does the index stay current?</summary><p>Incremental indexing updates changed files. With auto-watch enabled, an eligible active MCP session can watch an already indexed project. Automatic first indexing is a separate opt-in setting. The local UI daemon is not a promise of a permanent background watcher.</p></details>
-            <details><summary>How much language coverage is available?</summary><p>Bundled tree-sitter grammars cover a broad range of languages and formats. Supported language families also have Hybrid LSP semantic resolution. Extraction depth, type resolution and framework relationships vary; the <a href="https://github.com/DeusData/codebase-memory-mcp#language-support">language support matrix</a> describes the details.</p></details>
-            <details><summary>Does Smart CI select tests for every indexed language?</summary><p>No. Test narrowing currently supports C/C++ family code with supported test-harness conventions or declared equivalents. It requires configuration, admitted coverage and a compatible runner. Missing or incompatible evidence broadens execution or returns <code>run_all</code>. See the <a href="https://github.com/DeusData/codebase-memory-mcp/blob/main/docs/SMART_CI.md">Smart CI guide</a>.</p></details>
-            <details><summary>How do I verify the release?</summary><p>Use the signed release artifacts and checksums, and review the release's verification information. The <a href="https://github.com/DeusData/codebase-memory-mcp/blob/main/SECURITY.md">security policy</a> explains artifact verification, antivirus reports and vulnerability reporting.</p></details>
-            <details><summary>Is it free and open source?</summary><p>Yes. Codebase Memory is MIT licensed. Source, release binaries, detailed documentation and contribution guidelines are available on <a href="https://github.com/DeusData/codebase-memory-mcp">GitHub</a>.</p></details>
+            <details><summary>How much language coverage is available?</summary><p>Bundled tree-sitter grammars cover a broad range of languages and formats. Supported language families also have Hybrid LSP semantic resolution. Extraction depth, type resolution and framework relationships vary; the <a href="https://github.com/devcoderama/codebase-memory-mcp#language-support">language support matrix</a> describes the details.</p></details>
+            <details><summary>Does Smart CI select tests for every indexed language?</summary><p>No. Test narrowing currently supports C/C++ family code with supported test-harness conventions or declared equivalents. It requires configuration, admitted coverage and a compatible runner. Missing or incompatible evidence broadens execution or returns <code>run_all</code>. See the <a href="https://github.com/devcoderama/codebase-memory-mcp/blob/main/docs/SMART_CI.md">Smart CI guide</a>.</p></details>
+            <details><summary>How do I verify the release?</summary><p>Use the signed release artifacts and checksums, and review the release's verification information. The <a href="https://github.com/devcoderama/codebase-memory-mcp/blob/main/SECURITY.md">security policy</a> explains artifact verification, antivirus reports and vulnerability reporting.</p></details>
+            <details><summary>Is it free and open source?</summary><p>Yes. Codebase Memory is MIT licensed. Source, release binaries, detailed documentation and contribution guidelines are available on <a href="https://github.com/devcoderama/codebase-memory-mcp">GitHub</a>.</p></details>
         </div>
     </section>
 
     <section class="section" id="releases">
         <div class="section-head"><div><p class="eyebrow">Project updates</p><h2>What's shipping.</h2></div><p>Recent releases from GitHub, with the implementation details and fixes behind each version.</p></div>
         <div id="releases-list"><p class="skeleton">Loading recent releases from GitHub…</p></div>
-        <noscript><p><a href="https://github.com/DeusData/codebase-memory-mcp/releases">Read the release history on GitHub →</a></p></noscript>
-        <a class="source-link" href="https://github.com/DeusData/codebase-memory-mcp/releases">View all releases on GitHub →</a>
+        <noscript><p><a href="https://github.com/devcoderama/codebase-memory-mcp/releases">Read the release history on GitHub →</a></p></noscript>
+        <a class="source-link" href="https://github.com/devcoderama/codebase-memory-mcp/releases">View all releases on GitHub →</a>
     </section>
 </main>
-<footer><div class="container footer-inner"><div><a class="brand" href="#main">Codebase Memory</a><p>Local code intelligence. Open source, MIT licensed.</p></div><div class="footer-links"><a href="https://discord.gg/KguGXxg2X">Discord</a><a href="https://github.com/DeusData/codebase-memory-mcp">GitHub</a><a href="https://github.com/DeusData/codebase-memory-mcp#readme">Documentation</a><a href="https://github.com/DeusData/codebase-memory-mcp/blob/main/SECURITY.md">Security</a><a href="llms.txt">llms.txt</a></div></div></footer>
+<footer><div class="container footer-inner"><div><a class="brand" href="#main">Codebase Memory</a><p>Local code intelligence. Open source, MIT licensed.</p></div><div class="footer-links"><a href="https://discord.gg/KguGXxg2X">Discord</a><a href="https://github.com/devcoderama/codebase-memory-mcp">GitHub</a><a href="https://github.com/devcoderama/codebase-memory-mcp#readme">Documentation</a><a href="https://github.com/devcoderama/codebase-memory-mcp/blob/main/SECURITY.md">Security</a><a href="llms.txt">llms.txt</a></div></div></footer>
 
 <script>
     (function () {
-        var REPO = 'DeusData/codebase-memory-mcp';
+        var REPO = 'devcoderama/codebase-memory-mcp';
         var listEl = document.getElementById('releases-list');
         if (!listEl) return;
 

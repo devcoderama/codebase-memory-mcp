@@ -4,7 +4,7 @@ These are screenshots and browser recordings of the real application using publi
 
 ## High-resolution recordings: 20 October
 
-- Repository: [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)
+- Repository: [devcoderama/codebase-memory-mcp](https://github.com/devcoderama/codebase-memory-mcp)
 - Source commit: `4cf44147e639ae070ee44d9230244bfb9d9676e0`
 - Build: `make -f Makefile.cbm cbm-with-ui`, with the standard frontend and experimental agent activity disabled
 - Capture: built-in browser screenshots on macOS, English locale, native viewport **1600 × 1000**, **12 frames per second**

@@ -49,7 +49,7 @@ def run(run_id, created, status="completed", conclusion="failure", attempt=1, ev
     return {"id": run_id, "created_at": created, "status": status, "conclusion": conclusion,
             "run_attempt": attempt, "event": event, "head_branch": "main",
             "path": ".github/workflows/release.yml",
-            "repository": {"full_name": "DeusData/codebase-memory-mcp"},
+            "repository": {"full_name": "devcoderama/codebase-memory-mcp"},
             "html_url": f"https://example.invalid/runs/{run_id}"}
 
 
@@ -65,7 +65,7 @@ GATE = GREEN + [job("smoke / smoke-unix (ubuntu-latest, linux, amd64)", "failure
 
 
 class FakeGitHub:
-    repo = "DeusData/codebase-memory-mcp"
+    repo = "devcoderama/codebase-memory-mcp"
 
     def __init__(self, runs, jobs, issues=(), comments=None):
         self.runs = runs

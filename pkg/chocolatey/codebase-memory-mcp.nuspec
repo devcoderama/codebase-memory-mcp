@@ -5,11 +5,11 @@
     <version>0.13.0</version>
     <title>codebase-memory-mcp</title>
     <authors>DeusData</authors>
-    <projectUrl>https://github.com/DeusData/codebase-memory-mcp</projectUrl>
-    <licenseUrl>https://github.com/DeusData/codebase-memory-mcp/blob/main/LICENSE</licenseUrl>
+    <projectUrl>https://github.com/devcoderama/codebase-memory-mcp</projectUrl>
+    <licenseUrl>https://github.com/devcoderama/codebase-memory-mcp/blob/main/LICENSE</licenseUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
-    <projectSourceUrl>https://github.com/DeusData/codebase-memory-mcp</projectSourceUrl>
-    <bugTrackerUrl>https://github.com/DeusData/codebase-memory-mcp/issues</bugTrackerUrl>
+    <projectSourceUrl>https://github.com/devcoderama/codebase-memory-mcp</projectSourceUrl>
+    <bugTrackerUrl>https://github.com/devcoderama/codebase-memory-mcp/issues</bugTrackerUrl>
     <tags>mcp ai claude code-intelligence codebase developer-tools tree-sitter llm</tags>
     <summary>Fast code intelligence engine for AI coding agents</summary>
     <description>
@@ -28,7 +28,7 @@ After installation, run:
 
 to configure your coding agents automatically.
     </description>
-    <releaseNotes>https://github.com/DeusData/codebase-memory-mcp/releases/tag/v0.13.0</releaseNotes>
+    <releaseNotes>https://github.com/devcoderama/codebase-memory-mcp/releases/tag/v0.13.0</releaseNotes>
   </metadata>
   <files>
     <file src="tools\**" target="tools" />

@@ -9,53 +9,53 @@
 # approval for the matching path.
 
 # Default owner gate: every pull request crosses the project owner's desk.
-* @DeusData
+* @devcoderama
 
 # Security-sensitive and authority-sensitive surfaces.
-/.github/ @DeusData
-/scripts/ @DeusData
-/Makefile.cbm @DeusData
-/SECURITY.md @DeusData
-/docs/SECURITY-DISCLOSURE.md @DeusData
-/CONTRIBUTING.md @DeusData
-/CODE_OF_CONDUCT.md @DeusData
-/DCO @DeusData
-/LICENSE @DeusData
-/MAINTAINERS.md @DeusData
+/.github/ @devcoderama
+/scripts/ @devcoderama
+/Makefile.cbm @devcoderama
+/SECURITY.md @devcoderama
+/docs/SECURITY-DISCLOSURE.md @devcoderama
+/CONTRIBUTING.md @devcoderama
+/CODE_OF_CONDUCT.md @devcoderama
+/DCO @devcoderama
+/LICENSE @devcoderama
+/MAINTAINERS.md @devcoderama
 
 # Release and distribution surfaces.
-/pkg/ @DeusData
-/install.sh @DeusData
-/install.ps1 @DeusData
-/server.json @DeusData
-/glama.json @DeusData
-/flake.nix @DeusData
-/flake.lock @DeusData
-/THIRD_PARTY.md @DeusData
-/vendored/ @DeusData
-/internal/cbm/vendored/ @DeusData
+/pkg/ @devcoderama
+/install.sh @devcoderama
+/install.ps1 @devcoderama
+/server.json @devcoderama
+/glama.json @devcoderama
+/flake.nix @devcoderama
+/flake.lock @devcoderama
+/THIRD_PARTY.md @devcoderama
+/vendored/ @devcoderama
+/internal/cbm/vendored/ @devcoderama
 
 # Core product surfaces.
-/src/foundation/ @DeusData
-/src/store/ @DeusData
-/src/cypher/ @DeusData
-/src/graph_buffer/ @DeusData
-/src/mcp/ @DeusData
-/src/cli/ @DeusData
-/src/discover/ @DeusData
-/src/watcher/ @DeusData
-/src/pipeline/ @DeusData
-/src/git/ @DeusData
-/src/semantic/ @DeusData
-/src/simhash/ @DeusData
-/src/traces/ @DeusData
-/src/ui/ @DeusData
+/src/foundation/ @devcoderama
+/src/store/ @devcoderama
+/src/cypher/ @devcoderama
+/src/graph_buffer/ @devcoderama
+/src/mcp/ @devcoderama
+/src/cli/ @devcoderama
+/src/discover/ @devcoderama
+/src/watcher/ @devcoderama
+/src/pipeline/ @devcoderama
+/src/git/ @devcoderama
+/src/semantic/ @devcoderama
+/src/simhash/ @devcoderama
+/src/traces/ @devcoderama
+/src/ui/ @devcoderama
 
 # Extraction, language support, and graph UI.
-/internal/cbm/ @DeusData
-/tools/ @DeusData
-/graph-ui/ @DeusData
+/internal/cbm/ @devcoderama
+/tools/ @devcoderama
+/graph-ui/ @devcoderama
 
 # Test and reproduction infrastructure.
-/tests/ @DeusData
-/test-infrastructure/ @DeusData
+/tests/ @devcoderama
+/test-infrastructure/ @devcoderama

@@ -216,7 +216,7 @@ func TestArchiveCopyRequiresTheDeclaredSize(t *testing.T) {
 }
 
 func TestDownloadBaseFollowsTheInstallShPolicy(t *testing.T) {
-	githubBase := "https://github.com/DeusData/codebase-memory-mcp/releases/download/v" + version
+	githubBase := "https://github.com/devcoderama/codebase-memory-mcp/releases/download/v" + version
 	if base, loopback, err := downloadBase(""); err != nil || base != githubBase || loopback {
 		t.Fatalf("unset override = (%q, %v, %v), want the GitHub base", base, loopback, err)
 	}

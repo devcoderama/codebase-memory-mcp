@@ -1094,7 +1094,7 @@ class ReleaseVersionTests(unittest.TestCase):
     exists. The wrapper maps it back to the tag form it was built from.
     """
 
-    TAG_BASE = "https://github.com/DeusData/codebase-memory-mcp/releases/download/v"
+    TAG_BASE = "https://github.com/devcoderama/codebase-memory-mcp/releases/download/v"
 
     def _installed_as(self, metadata_version):
         return mock.patch("importlib.metadata.version", return_value=metadata_version)
@@ -1123,7 +1123,7 @@ class ReleaseVersionTests(unittest.TestCase):
 
 
 class DownloadBaseTests(unittest.TestCase):
-    GITHUB_BASE = "https://github.com/DeusData/codebase-memory-mcp/releases/download/v1.2.3"
+    GITHUB_BASE = "https://github.com/devcoderama/codebase-memory-mcp/releases/download/v1.2.3"
 
     def test_unset_or_empty_uses_the_github_release_base(self):
         self.assertEqual(_cli._download_base("1.2.3", {}), (self.GITHUB_BASE, False))
