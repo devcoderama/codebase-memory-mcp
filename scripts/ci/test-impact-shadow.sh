@@ -32,7 +32,7 @@ set -euo pipefail
 usage() { sed -n '2,28p' "$0" | sed 's/^# \{0,1\}//'; }
 
 FETCH_DIR=""
-REPO="${GITHUB_REPOSITORY:-DeusData/codebase-memory-mcp}"
+REPO="${GITHUB_REPOSITORY:-devcoderama/codebase-memory-mcp}"
 BINARY=""
 OUT=""
 BASE="HEAD^1"

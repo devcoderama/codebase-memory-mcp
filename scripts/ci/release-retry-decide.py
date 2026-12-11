@@ -39,7 +39,7 @@ from pathlib import Path
 
 MAX_ATTEMPTS = 3  # the first run plus two reruns
 WORKFLOW_PATH = ".github/workflows/release.yml"
-REPOSITORY = "DeusData/codebase-memory-mcp"
+REPOSITORY = "devcoderama/codebase-memory-mcp"
 EVENTS = ("schedule", "workflow_dispatch")
 
 # Job families (the job name up to " (") whose failure is never retried.
