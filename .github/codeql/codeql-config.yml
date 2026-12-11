@@ -21,6 +21,7 @@ paths:
   - .github
 paths-ignore:
   - internal/cbm/vendored
+  - vendored
   - graph-ui/vendor
   - graph-ui/fixtures
   - graph-ui/verification
